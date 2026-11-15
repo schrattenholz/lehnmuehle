@@ -41,7 +41,7 @@
 			<% end_if %>
 			$ContentObjects.Sort('SortID').First.renderIT
 			<% if $ContentObjects.Sort('SortID').First.ObjectWidth=="full" %>
-				$ContentObjects.Sort('SortID').First.$ColorSet.MarkupAfter
+				$ContentObjects.Sort('SortID').First.ColorSet.MarkupAfter
 			<% end_if %>
         </div>
       </div>
