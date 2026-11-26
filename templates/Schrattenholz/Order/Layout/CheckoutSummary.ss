@@ -164,6 +164,13 @@ function checkoutSummary(nextLink,pageLink){
 	jQuery.ajax({
 		url: pageLink+"/makeOrder",
 		success: function(data) {
+		try{
+			var antwort=JSON.parse(data);
+			if(antwort && antwort.Status=='expired'){
+				window.location=antwort.Value;
+				return;
+			}
+		}catch(e){}
 		window.location=nextLink; 
 		console.log("checkoutSummary="+data);
 		if(parseInt(data)>0){
