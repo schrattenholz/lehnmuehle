@@ -135,17 +135,18 @@
               <div class="form-group">
                 <label for="Password">Password*</label>
                 <div class="password-toggle">
-                  <input class="form-control" type="password" pattern="(?=.*[1-9])(?=.*[a-z])(?=.*[A-Z]).{8,}" id="CreateUserAccountPassword" name="CreateUserAccountPassword" required>
+                  <input class="form-control" type="password" pattern="(?:(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])|(?=.*[a-z])(?=.*[A-Z])(?=.*[^A-Za-z0-9])|(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9])|(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9])).{8,}" id="CreateUserAccountPassword" name="CreateUserAccountPassword" required>
                   <label class="password-toggle-btn">
                     <input class="custom-control-input" type="checkbox"><i class="czi-eye password-toggle-indicator"></i><span class="sr-only">Anzeigen</span>
                   </label>
-				  <div class="invalid-feedback">Das  Passwort muss 6 bis 12 Zeichen haben und aus Zahlen sowie Klein/Großbuchstaben bestehen.</div>
+				  <div class="invalid-feedback">Mindestens 8 Zeichen und mindestens drei dieser vier Arten: Kleinbuchstaben, Großbuchstaben, Ziffern, Sonderzeichen.</div>
+				  <small class="form-text text-muted">Mindestens 8 Zeichen, davon drei dieser vier Arten: Kleinbuchstaben, Großbuchstaben, Ziffern, Sonderzeichen.</small>
                 </div>
               </div>
 <div class="form-group">
                 <label for="Password">Password-Wiederholung*</label>
                 <div class="password-toggle">
-                  <input class="form-control" type="password" pattern="(?=.*[1-9])(?=.*[a-z])(?=.*[A-Z]).{8,}" id="CreateUserAccountPasswordConfirm" name="CreateUserAccountPasswordConfirm" required>
+                  <input class="form-control" type="password" pattern="(?:(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])|(?=.*[a-z])(?=.*[A-Z])(?=.*[^A-Za-z0-9])|(?=.*[a-z])(?=.*[0-9])(?=.*[^A-Za-z0-9])|(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9])).{8,}" id="CreateUserAccountPasswordConfirm" name="CreateUserAccountPasswordConfirm" required>
                   <label class="password-toggle-btn">
                     <input class="custom-control-input" type="checkbox"><i class="czi-eye password-toggle-indicator"></i><span class="sr-only">Anzeigen</span>
                   </label>
